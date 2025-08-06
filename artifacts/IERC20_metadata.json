@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "recipient",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "transfer",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"TokenAirdrop.sol": "IERC20"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 100
+		},
+		"remappings": []
+	},
+	"sources": {
+		"TokenAirdrop.sol": {
+			"keccak256": "0x2bc4a0ef476e793c7e6a7b0ced203d52b358f4a59ced99bb120769932c804ef5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://67bb27cb4551c3dc69b3acdbf5e6a1115971884af6efd61bb816be7ca8c88374",
+				"dweb:/ipfs/QmdS6CG5FV6968vGMuDL3YYhHJV6y4nYWrrv5HqksTzn2c"
+			]
+		}
+	},
+	"version": 1
+}
